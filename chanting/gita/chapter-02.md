@@ -383,7 +383,6 @@ permalink: /gita-chapter-02/
 <a href="#verses-25-29">२५-२९</a>
 <a href="#verses-30-34">३०-३४</a>
 <a href="#verses-35-39">३०-३९</a>
-</section>
 
 </div>
 
