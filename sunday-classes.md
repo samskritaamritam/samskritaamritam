@@ -344,10 +344,19 @@ permalink: /sunday-classes/
 <a id="class-32"></a>
 ## कक्षा-३२ (२२-११-२०२६)
 
-- गीतायाः भाषा-१, पाठ-१७, पुटसंङ्ख्या - ११०-११२
+- गीतायाः भाषा-१, पाठ-१८, पुटसंङ्ख्या - ११०-११२
 - पाठविषयः - कर्म
 - अभ्यासः- इदम् शब्दः
 - **दृश्यश्रव्यमुद्रणम्:** [▶ पूर्वाह्ने १० वादने](https://drive.google.com/file/d/1PX_wMtqsz1F0ssyaGsg8eQBfLag_LM1H/view?usp=drive_link) · [▶ सायं ९ वादने](https://drive.google.com/file/d/1dELbYw9UpOGPyWLvhSBFJ35ipuvo5tWN/view?usp=drive_link)
+
+---
+
+<a id="class-33"></a>
+## कक्षा-३३ (२९-११-२०२६)
+
+- गीतायाः भाषा-१, पाठ-१८, पुटसंङ्ख्या - ११३-११५
+- पाठविषयः - सर्वनामशब्दानाम् कर्मपदरूपाणि, उभयतः, परितः, विना
+- **दृश्यश्रव्यमुद्रणम्:** [▶ पूर्वाह्ने १० वादने](https://drive.google.com/file/d/1Jj-K-fQMfJ19TxXSq2t7nEkav-siJ6hx/view?usp=drive_link) · [▶ सायं ९ वादने](https://drive.google.com/file/d/1wFhy75RsSIWvlRiTDyC9-ppMaeuJMCjm/view?usp=drive_link)
 
 ---
 

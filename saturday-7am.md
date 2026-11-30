@@ -168,11 +168,20 @@ permalink: /saturday-7am/
 - Topics: karma, kutaH, bhutakAlaH
 - **Video:** [Video](https://drive.google.com/file/d/1uQI4tIhIsCDbL8TPoBADdH8Vx4-14o9D/view?usp=drive_link)
 - **PPT:** [PPT](https://drive.google.com/file/d/10ZqIe641OqX7qvSAPZrkS_CdGnMXGnWj/view?usp=drive_link) 
-
 - **Topic-videos:** [kutaH](https://drive.google.com/file/d/1CWDCHI31fPjNiIbJ-nYg55Mv68_VnOiz/view?usp=drive_link), [bhutakAlaH](https://drive.google.com/file/d/19HBtxgXnDWZj0MHF63id8IWrkcQf8K1p/view?usp=drive_link)
 
+---
+
+<a id="class-16"></a>
+## Class-16 (28-11-2026)
+
+- Topics: bhutakAlaH, dure-samIpe 
+- **Video:** [Video](https://drive.google.com/file/d/1hTrVdHQxLmxYZeIgtOBpolSB2fkoS-Wu/view?usp=drive_link)
+- **PPT:** [PPT](https://drive.google.com/file/d/1qh3ek8yu2kGO2f-IPv8QL2BvIJtH8Tvp/view?usp=drive_link)
+- **Topic-videos:** [dure-samIpe](https://drive.google.com/file/d/1XjUklxSCT1TFn8j8VnQoRccUWymbBdPI/view?usp=drive_link), [bhutakAlaH](https://drive.google.com/file/d/19HBtxgXnDWZj0MHF63id8IWrkcQf8K1p/view?usp=drive_link)
 
 ---
+
 </details>
 
 </div>
