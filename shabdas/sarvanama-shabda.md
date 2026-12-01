@@ -12,19 +12,19 @@ permalink: /sarvanama-shabda/
 <details class="shabda-nav-group">
 <summary>सर्वनामशब्दाः</summary>
 <ul>
-<li><a href="#shabda-4-17-1">तद्</a></li>
-<li><a href="#shabda-4-17-2">तद्</a></li>
-<li><a href="#shabda-4-17-3">तद्</a></li>
-<li><a href="#shabda-4-17-4">यद्</a></li>
-<li><a href="#shabda-4-17-5">यद्</a></li>
-<li><a href="#shabda-4-17-6">यद्</a></li>
-<li><a href="#shabda-4-17-7">सर्व</a></li>
-<li><a href="#shabda-4-17-8">सर्व</a></li>
-<li><a href="#shabda-4-17-9">सर्व</a></li>
-<li><a href="#shabda-4-17-10">इदम्</a></li>
-<li><a href="#shabda-4-17-11">इदम्</a></li>
-<li><a href="#shabda-4-17-12">इदम्</a></li>
-<li><a href="#shabda-4-17-13">भवत्</a></li>
+<li><a href="#shabda-4-17-1">तद् (पुल्लिङ्गः)</a></li>
+<li><a href="#shabda-4-17-2">तद् (स्त्रीलिङ्गः)</a></li>
+<li><a href="#shabda-4-17-3">तद् (नपुंसकलिङ्गः)</a></li>
+<li><a href="#shabda-4-17-4">यद् (पुल्लिङ्गः)</a></li>
+<li><a href="#shabda-4-17-5">यद् (स्त्रीलिङ्गः)</a></li>
+<li><a href="#shabda-4-17-6">यद् (नपुंसकलिङ्गः)</a></li>
+<li><a href="#shabda-4-17-7">सर्व (पुल्लिङ्गः)</a></li>
+<li><a href="#shabda-4-17-8">सर्व (स्त्रीलिङ्गः)</a></li>
+<li><a href="#shabda-4-17-9">सर्व (नपुंसकलिङ्गः)</a></li>
+<li><a href="#shabda-4-17-10">इदम् (पुल्लिङ्गः)</a></li>
+<li><a href="#shabda-4-17-11">इदम् (स्त्रीलिङ्गः)</a></li>
+<li><a href="#shabda-4-17-12">इदम् (नपुंसकलिङ्गः)</a></li>
+<li><a href="#shabda-4-17-13">भवत् (पुल्लिङ्गः)</a></li>
 <li><a href="#shabda-4-17-14">अस्मद्</a></li>
 <li><a href="#shabda-4-17-15">युष्मद्</a></li>
 </ul></details>
