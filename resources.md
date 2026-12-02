@@ -5,7 +5,8 @@ subtitle: Resources
 permalink: /resources/
 ---
 
-<div class="exp-home-links resources-links">
+<div class="exp-home-links"
+     style="grid-template-columns: repeat(2, minmax(0, 220px)); max-width: 460px; margin-left: auto; margin-right: auto;">
 
   <a class="exp-home-link-card" href="{{ '/topic-videos/' | relative_url }}">
     <div class="exp-home-link-label">🎬 सम्भाषणसंस्कृतम्</div>
