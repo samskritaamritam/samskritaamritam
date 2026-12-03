@@ -5,20 +5,32 @@ subtitle: सायं नववादने
 permalink: /saturday-9pm/
 ---
 
-<div class="class-layout">
+<details class="book-section course-picker" id="course-picker" style="margin-bottom: 1.2rem;">
+  <summary class="book-summary" id="course-picker-summary">
+    <img src="{{ '/assets/images/books/sambhAShanam.png' | relative_url }}"
+         alt="सम्भाषणवर्गः" class="book-cover" id="selected-course-image">
+    <span class="book-title" id="selected-course-title">सम्भाषणवर्गः</span>
+  </summary>
+  <div class="course-picker-options" style="padding: .6rem 0;">
+    <button type="button" class="course-option" data-course="sambhashanam"
+      style="display:grid;grid-template-columns:70px 1fr;align-items:center;gap:1rem;width:100%;padding:.6rem 1rem;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;">
+      <img src="{{ '/assets/images/books/sambhAShanam.png' | relative_url }}" alt="" class="book-cover">
+      <span>सम्भाषणवर्गः</span>
+    </button>
+    <button type="button" class="course-option" data-course="gitayah-bhasha-1"
+      style="display:grid;grid-template-columns:70px 1fr;align-items:center;gap:1rem;width:100%;padding:.6rem 1rem;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;">
+      <img src="{{ '/assets/images/classes/gItAyAH-bhASHA-1.jpg' | relative_url }}" alt="" class="book-cover">
+      <span>गीतायाः भाषा-१</span>
+    </button>
+  </div>
+</details>
+
+<div class="class-layout" id="saturday-course-layout">
 
 <div class="class-main">
 
-<details class="book-section" open markdown="1">
-
-<summary class="book-summary">
-  <img src="{{ '/assets/images/books/sambhAShanam.png' | relative_url }}"
-       alt="सम्भाषणवर्गः"
-       class="book-cover">
-  <span class="book-title">सम्भाषणवर्गः</span>
-</summary>
-
-
+<div class="course-view sambhashanam-view" id="view-sambhashanam">
+<div class="book-section" markdown="1">
 [▶ नवीनतमा कक्षा](#class-28)
 
 <a id="class-1"></a>
@@ -349,12 +361,32 @@ permalink: /saturday-9pm/
 
 ---
 
-</details>
+</div>
+</div>
+
+<div class="course-view gitayah-bhasha-1-view" id="view-gitayah-bhasha-1" hidden>
+  <div class="book-section" markdown="1">
+[▶ नवीनतमा कक्षा](#gitayah-bhasha-1-class-1)
+
+<a id="gitayah-bhasha-1-class-1"></a>
+## कक्षा-०१ (२१-११-२०२६)
+
+- गीतायाः भाषा-१ पुटसंङ्ख्या ०१-१३,
+- पाठविषयः-१ - पाठः ०१ - मम, भवतः, भवत्याः
+- पाठविषयः-२ - पाठः ०२ - सः, एषः, सा, एषा, तत्, एतत्, ते, एते, ताः, एताः, तानि, एतानि
+- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1K0wKJkUZg0e4ULTuXAbxMP_TiXUGGDKv/view?usp=drive_link)
+
+---
+    
+    
+  </div>
+</div>
 
 </div>
 
 <aside class="class-sidebar">
 
+<div class="sidebar-view sambhashanam-sidebar" id="sidebar-sambhashanam">
 <details open markdown="1">
 <summary>पठनसामग्री</summary>
 
@@ -365,7 +397,65 @@ permalink: /saturday-9pm/
 - [homework](https://drive.google.com/file/d/1ZAJhG4QjJVzKXObzujcAY0MgsIoieoE6/view?usp=drive_link)
 
 </details>
+</div>
 
+<!-- side bar
+<div class="sidebar-view gitayah-bhasha-1-sidebar" id="sidebar-gitayah-bhasha-1" hidden>
+  <details open>
+    <summary>गीतासामग्री</summary>
+    <ul>
+      <li>पाठसूची</li>
+      <li>श्लोकाः</li>
+      <li>पाठनोट्स</li>
+      <li>अनुपूरकसामग्री</li>
+    </ul>
+  </details>
+</div>
+-->
 </aside>
 
 </div>
+
+<script>
+(function () {
+  const picker = document.getElementById("course-picker");
+  const selectedImage = document.getElementById("selected-course-image");
+  const selectedTitle = document.getElementById("selected-course-title");
+  const options = document.querySelectorAll(".course-option");
+  const sambhashanamMain = document.getElementById("view-sambhashanam");
+  const gitayahBhasha1Main = document.getElementById("view-gitayah-bhasha-1");
+  const sambhashanamSidebar = document.getElementById("sidebar-sambhashanam");
+  const gitayahBhasha1Sidebar = document.getElementById("sidebar-gitayah-bhasha-1");
+
+  function switchCourse(course) {
+    const isSambhashanam = course === "sambhashanam";
+    const isGitayahBhasha1 = course === "gitayah-bhasha-1";
+
+    sambhashanamMain.hidden = !isSambhashanam;
+    gitayahBhasha1Main.hidden = !isGitayahBhasha1;
+    sambhashanamSidebar.hidden = !isSambhashanam;
+    if (gitayahBhasha1Sidebar) {
+      gitayahBhasha1Sidebar.hidden = !isGitayahBhasha1;
+    }
+
+    if (isSambhashanam) {
+      selectedImage.src = "{{ '/assets/images/books/sambhAShanam.png' | relative_url }}";
+      selectedImage.alt = "सम्भाषणवर्गः";
+      selectedTitle.textContent = "सम्भाषणवर्गः";
+    } else if (isGitayahBhasha1) {
+      selectedImage.src = "{{ '/assets/images/classes/gItAyAH-bhASHA-1.jpg' | relative_url }}";
+      selectedImage.alt = "गीतायाः भाषा-१";
+      selectedTitle.textContent = "गीतायाः भाषा-१";
+    }
+
+    picker.open = false;
+  }
+
+
+  options.forEach(function (button) {
+    button.addEventListener("click", function () {
+      switchCourse(this.dataset.course);
+    });
+  });
+})();
+</script>
