@@ -19,7 +19,7 @@ permalink: /saturday-9pm-switch/
     </button>
     <button type="button" class="course-option" data-course="gitayah-bhasha"
       style="display:grid;grid-template-columns:70px 1fr;align-items:center;gap:1rem;width:100%;padding:.6rem 1rem;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;">
-      <img src="{{ '/assets/images/books/gitayah-bhasha.png' | relative_url }}" alt="" class="book-cover">
+      <img src="{{ '/assets/images/classes/gItAyAH-bhASHA-1.jpg' | relative_url }}" alt="" class="book-cover">
       <span>गीतायाः भाषा</span>
     </button>
   </div>
@@ -366,8 +366,21 @@ permalink: /saturday-9pm-switch/
 
 <div class="course-view gitayah-bhasha-view" id="view-gitayah-bhasha" hidden>
   <div class="book-section">
-    <p>गीतायाः भाषा पाठाः अत्र स्थापिताः भविष्यन्ति।</p>
+    <p>गीतायाः भाषा-१ पाठाः अत्र उपलभ्यमानाः सन्ति</p>
     <!-- Add GitayaH Bhasha lessons and videos here. -->
+[▶ नवीनतमा कक्षा](#class-1)
+
+<a id="class-1"></a>
+## कक्षा-०१ (२१-११-२०२६)
+
+- गीतायाः भाषा-१ पुटसंङ्ख्या ०१-१३,
+- पाठविषयः-१ - पाठः ०१ - मम, भवतः, भवत्याः
+- पाठविषयः-२ - पाठः ०२ - सः, एषः, सा, एषा, तत्, एतत्, ते, एते, ताः, एताः, तानि, एतानि
+- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1K0wKJkUZg0e4ULTuXAbxMP_TiXUGGDKv/view?usp=drive_link)
+
+---
+    
+    
   </div>
 </div>
 
@@ -388,6 +401,7 @@ permalink: /saturday-9pm-switch/
 </details>
 </div>
 
+<!-- side bar
 <div class="sidebar-view gitayah-bhasha-sidebar" id="sidebar-gitayah-bhasha" hidden>
   <details open>
     <summary>गीतासामग्री</summary>
@@ -399,7 +413,7 @@ permalink: /saturday-9pm-switch/
     </ul>
   </details>
 </div>
-
+-->
 </aside>
 
 </div>
