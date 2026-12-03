@@ -365,7 +365,7 @@ permalink: /saturday-9pm-switch/
 </div>
 
 <div class="course-view gitayah-bhasha-view" id="view-gitayah-bhasha" hidden>
-  <div class="book-section">
+  <div class="book-section" markdown="1">
     <p>गीतायाः भाषा-१ पाठाः अत्र उपलभ्यमानाः सन्ति</p>
     <!-- Add GitayaH Bhasha lessons and videos here. -->
 [▶ नवीनतमा कक्षा](#class-1)
@@ -434,14 +434,14 @@ permalink: /saturday-9pm-switch/
     sambhashanamMain.hidden = !isSambhashanam;
     gitayahMain.hidden = isSambhashanam;
     sambhashanamSidebar.hidden = !isSambhashanam;
-    gitayahSidebar.hidden = isSambhashanam;
+    if (gitayahSidebar) gitayahSidebar.hidden = isSambhashanam;
 
     if (isSambhashanam) {
       selectedImage.src = "{{ '/assets/images/books/sambhAShanam.png' | relative_url }}";
       selectedImage.alt = "सम्भाषणवर्गः";
       selectedTitle.textContent = "सम्भाषणवर्गः";
     } else {
-      selectedImage.src = "{{ '/assets/images/books/gitayah-bhasha.png' | relative_url }}";
+      selectedImage.src = "{{ '/assets/images/classes/gItAyAH-bhASHA-1.jpg' | relative_url }}";
       selectedImage.alt = "गीतायाः भाषा";
       selectedTitle.textContent = "गीतायाः भाषा";
     }
