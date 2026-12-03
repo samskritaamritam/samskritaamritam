@@ -25,6 +25,19 @@ permalink: /pullinga-shabda/
 <main class="shabda-content">
 <h1>पुल्लिङ्गशब्दाः</h1>
 <p class="shabda-intro">आवश्यकं शब्दरूपं चयनं कृत्वा पठतु।</p>
+<div class="shabda-vibhakti-filter">
+<label for="shabda-vibhakti-select">विभक्तिः चयनं करोतु:</label>
+<select id="shabda-vibhakti-select" class="shabda-vibhakti-select">
+<option value="all">सर्वम्</option>
+<option value="prathama">प्रथमा</option>
+<option value="dvitiiya">द्वितीया</option>
+<option value="tritiiya">तृतीया</option>
+<option value="chaturthii">चतुर्थी</option>
+<option value="panchamii">पञ्चमी</option>
+<option value="shashthii">षष्ठी</option>
+<option value="saptamii">सप्तमी</option>
+<option value="sambodhanam">सम्बोधनम्</option>
+</select></div>
 
 <details class="shabda-table" id="shabda-4-1">
 <summary>अकारान्तः पुल्लिङ्गः रामशब्दः</summary>
@@ -136,12 +149,28 @@ permalink: /pullinga-shabda/
 .shabda-table summary { cursor: pointer; font-weight: 600; padding: .55rem .75rem; background: var(--cream-light, #F8F5EE); border: 1px solid var(--border, #DDD8CC); border-radius: .5rem; }
 .shabda-table[open] summary { margin-bottom: .5rem; }
 .shabda-table-body { overflow-x: auto; }
+.shabda-vibhakti-filter { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; margin: 1rem 0; }
+.shabda-vibhakti-filter label { font-weight: 600; }
+.shabda-vibhakti-select { min-width: 10rem; padding: .45rem .6rem; border: 1px solid var(--border, #DDD8CC); border-radius: .4rem; background: white; color: inherit; font: inherit; }
 .shabda-page table { width: 100%; border-collapse: collapse; }
 .shabda-page th, .shabda-page td { padding: .4rem; border: 1px solid var(--border, #DDD8CC); }
 @media (max-width: 800px) { .shabda-page { display: flex; flex-direction: column; } .shabda-nav-wrap { position: static; max-height: none; width: 100%; order: -1; } }
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+  var filter = document.getElementById("shabda-vibhakti-select");
+  if (filter) {
+    var caseNames = { prathama: "प्रथमा", dvitiiya: "द्वितीया", tritiiya: "तृतीया", chaturthii: "चतुर्थी", panchamii: "पञ्चमी", shashthii: "षष्ठी", saptamii: "सप्तमी", sambodhanam: "सम्बोधन" };
+    function applyVibhaktiFilter() {
+      var selected = filter.value;
+      document.querySelectorAll(".shabda-table tbody tr").forEach(function (row) {
+        var label = row.cells.length ? row.cells[0].textContent.trim() : "";
+        row.hidden = selected !== "all" && !label.startsWith(caseNames[selected]);
+      });
+    }
+    filter.addEventListener("change", applyVibhaktiFilter);
+    applyVibhaktiFilter();
+  }
   document.querySelectorAll(".shabda-nav a[href^=\"#]").forEach(function (link) {
     link.addEventListener("click", function () {
       var target = document.querySelector(link.getAttribute("href"));
