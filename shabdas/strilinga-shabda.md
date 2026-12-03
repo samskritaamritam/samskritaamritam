@@ -23,9 +23,8 @@ permalink: /strilinga-shabda/
 </aside>
 <main class="shabda-content">
 <h1>स्त्रीलिङ्गशब्दाः</h1>
-<p class="shabda-intro">आवश्यकं शब्दरूपं चयनं कृत्वा पठतु।</p>
 <div class="shabda-vibhakti-filter">
-<label for="shabda-vibhakti-select">विभक्तिः चयनं करोतु:</label>
+<label for="shabda-vibhakti-select">विभक्तेः चयनं करोतु</label>
 <select id="shabda-vibhakti-select" class="shabda-vibhakti-select">
 <option value="all">सर्वम्</option>
 <option value="prathama">प्रथमा</option>
