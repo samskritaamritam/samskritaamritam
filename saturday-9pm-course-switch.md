@@ -2,7 +2,7 @@
 layout: default
 title: शनिवासरस्य वर्गः
 subtitle: सायं नववादने
-permalink: /saturday-9pm/
+permalink: /saturday-9pm-switch/
 ---
 
 <details class="book-section course-picker" id="course-picker" style="margin-bottom: 1.2rem;">
