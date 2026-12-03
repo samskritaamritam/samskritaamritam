@@ -17,10 +17,10 @@ permalink: /saturday-9pm-switch/
       <img src="{{ '/assets/images/books/sambhAShanam.png' | relative_url }}" alt="" class="book-cover">
       <span>सम्भाषणवर्गः</span>
     </button>
-    <button type="button" class="course-option" data-course="gitayah-bhasha"
+    <button type="button" class="course-option" data-course="gitayah-bhasha-1"
       style="display:grid;grid-template-columns:70px 1fr;align-items:center;gap:1rem;width:100%;padding:.6rem 1rem;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;">
       <img src="{{ '/assets/images/classes/gItAyAH-bhASHA-1.jpg' | relative_url }}" alt="" class="book-cover">
-      <span>गीतायाः भाषा</span>
+      <span>गीतायाः भाषा-१</span>
     </button>
   </div>
 </details>
@@ -364,13 +364,12 @@ permalink: /saturday-9pm-switch/
 </div>
 </div>
 
-<div class="course-view gitayah-bhasha-view" id="view-gitayah-bhasha" hidden>
+<div class="course-view gitayah-bhasha-1-view" id="view-gitayah-bhasha-1" hidden>
   <div class="book-section" markdown="1">
-    <p>गीतायाः भाषा-१ पाठाः अत्र उपलभ्यमानाः सन्ति</p>
-    <!-- Add GitayaH Bhasha lessons and videos here. -->
-[▶ नवीनतमा कक्षा](#class-1)
+    गीतायाः भाषा-१ पाठाः अत्र उपलभ्यमानाः सन्ति ।
+[▶ नवीनतमा कक्षा](#gitayah-bhasha-1-class-1)
 
-<a id="class-1"></a>
+<a id="gitayah-bhasha-1-class-1"></a>
 ## कक्षा-०१ (२१-११-२०२६)
 
 - गीतायाः भाषा-१ पुटसंङ्ख्या ०१-१३,
@@ -402,7 +401,7 @@ permalink: /saturday-9pm-switch/
 </div>
 
 <!-- side bar
-<div class="sidebar-view gitayah-bhasha-sidebar" id="sidebar-gitayah-bhasha" hidden>
+<div class="sidebar-view gitayah-bhasha-1-sidebar" id="sidebar-gitayah-bhasha-1" hidden>
   <details open>
     <summary>गीतासामग्री</summary>
     <ul>
@@ -425,26 +424,31 @@ permalink: /saturday-9pm-switch/
   const selectedTitle = document.getElementById("selected-course-title");
   const options = document.querySelectorAll(".course-option");
   const sambhashanamMain = document.getElementById("view-sambhashanam");
-  const gitayahMain = document.getElementById("view-gitayah-bhasha");
+  const gitayahBhasha1Main = document.getElementById("view-gitayah-bhasha-1");
   const sambhashanamSidebar = document.getElementById("sidebar-sambhashanam");
-  const gitayahSidebar = document.getElementById("sidebar-gitayah-bhasha");
+  const gitayahBhasha1Sidebar = document.getElementById("sidebar-gitayah-bhasha-1");
 
   function switchCourse(course) {
     const isSambhashanam = course === "sambhashanam";
+    const isGitayahBhasha1 = course === "gitayah-bhasha-1";
+
     sambhashanamMain.hidden = !isSambhashanam;
-    gitayahMain.hidden = isSambhashanam;
+    gitayahBhasha1Main.hidden = !isGitayahBhasha1;
     sambhashanamSidebar.hidden = !isSambhashanam;
-    if (gitayahSidebar) gitayahSidebar.hidden = isSambhashanam;
+    if (gitayahBhasha1Sidebar) {
+      gitayahBhasha1Sidebar.hidden = !isGitayahBhasha1;
+    }
 
     if (isSambhashanam) {
       selectedImage.src = "{{ '/assets/images/books/sambhAShanam.png' | relative_url }}";
       selectedImage.alt = "सम्भाषणवर्गः";
       selectedTitle.textContent = "सम्भाषणवर्गः";
-    } else {
+    } else if (isGitayahBhasha1) {
       selectedImage.src = "{{ '/assets/images/classes/gItAyAH-bhASHA-1.jpg' | relative_url }}";
-      selectedImage.alt = "गीतायाः भाषा";
-      selectedTitle.textContent = "गीतायाः भाषा";
+      selectedImage.alt = "गीतायाः भाषा-१";
+      selectedTitle.textContent = "गीतायाः भाषा-१";
     }
+
     picker.open = false;
   }
 
