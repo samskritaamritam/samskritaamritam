@@ -366,7 +366,6 @@ permalink: /saturday-9pm-switch/
 
 <div class="course-view gitayah-bhasha-1-view" id="view-gitayah-bhasha-1" hidden>
   <div class="book-section" markdown="1">
-    गीतायाः भाषा-१ पाठाः अत्र उपलभ्यमानाः सन्ति ।
 [▶ नवीनतमा कक्षा](#gitayah-bhasha-1-class-1)
 
 <a id="gitayah-bhasha-1-class-1"></a>
