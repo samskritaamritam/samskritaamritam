@@ -182,6 +182,16 @@ permalink: /saturday-7am/
 
 ---
 
+<a id="class-17"></a>
+## Class-17 (05-12-2026)
+
+- Topics: bhutakAlaH, dure-samIpe 
+- **Video:** [Video](https://drive.google.com/file/d/1nDYBDUJVwn2nQkKQmUnXFZm3fJc4Y9_z/view?usp=drive_link)
+- **PPT:** [PPT](https://drive.google.com/file/d/1vEkE3R_sSXtKdFk-IzfgnPI3UkhUl0M4/view?usp=drive_link)
+- **Topic-videos:** [lot](https://drive.google.com/file/d/17Cf9odaIvErgjKvBC6FRbArakCCvISuN/view?usp=drive_link), [kati](https://drive.google.com/file/d/1sH-xWWbKYUUx8Q_LxAxw9FRyQOI5viQ6/view?usp=drive_link)
+
+---
+
 </details>
 
 </div>

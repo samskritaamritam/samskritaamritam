@@ -377,6 +377,16 @@ permalink: /saturday-9pm/
 - [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1K0wKJkUZg0e4ULTuXAbxMP_TiXUGGDKv/view?usp=drive_link)
 
 ---
+
+<a id="gitayah-bhasha-1-class-2"></a>
+## कक्षा-०२ (०८-१२-२०२६)
+
+- गीतायाः भाषा-१ पुटसंङ्ख्या १४-१५
+- पाठविषयः-१ - पाठः ०१ - एते के? कः, का, किम्, के, काः, कानि
+- टिप्पण्याम् विषेषचिन्तनम् - मङ्गलाचरणम्
+- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1zhGZ61c5i-j-oPPNd-EpYLN9C1yhLxTC/view?usp=drive_link)
+
+---
     
     
   </div>
@@ -399,19 +409,15 @@ permalink: /saturday-9pm/
 </details>
 </div>
 
-<!-- side bar
-<div class="sidebar-view gitayah-bhasha-1-sidebar" id="sidebar-gitayah-bhasha-1" hidden>
-  <details open>
-    <summary>गीतासामग्री</summary>
-    <ul>
-      <li>पाठसूची</li>
-      <li>श्लोकाः</li>
-      <li>पाठनोट्स</li>
-      <li>अनुपूरकसामग्री</li>
-    </ul>
-  </details>
+<div class="sidebar-view gitayah-bhasha-1-sidebar" id="sidebar-gitayah-bhasha-1">
+<details open markdown="1">
+<summary>पठनसामग्री</summary>
+
+- [टिप्पणी](https://drive.google.com/file/d/1ss5otm9H_a14kn-kZ-j8nngbyyVCjvNS/view?usp=drive_link)
+
+</details>
 </div>
--->
+
 </aside>
 
 </div>

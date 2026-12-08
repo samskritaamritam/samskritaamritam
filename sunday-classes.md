@@ -360,6 +360,15 @@ permalink: /sunday-classes/
 
 ---
 
+<a id="class-34"></a>
+## कक्षा-३३ (०६-१२-२०२६)
+
+- गीतायाः भाषा-१, पाठ-१८, पुटसंङ्ख्या - ११५-११७
+- पाठविषयः - उभयतः, परितः, विना
+- **दृश्यश्रव्यमुद्रणम्:** [▶ पूर्वाह्ने १० वादने](https://drive.google.com/file/d/1HoCcBpPO-bbwIysG5eTjfgmO5qG63Zlf/view?usp=drive_link) · [▶ सायं ९ वादने](https://drive.google.com/file/d/1ZbinORhXuAczHoXMVYMAcdvaEC0eDA-m/view?usp=drive_link)
+
+---
+
 </details>
 
 </div>
