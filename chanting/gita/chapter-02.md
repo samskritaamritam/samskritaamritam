@@ -364,6 +364,114 @@ permalink: /gita-chapter-02/
 </div>
 </section>
 
+<section class="gita-passage" id="verses-40-44">
+
+<h2>द्वितीयोऽध्यायः ४०-४४</h2>
+
+<div class="gita-verse">
+नेहाभिक्रमनाशोऽस्ति, प्रत्यवायो न विद्यते।  <br>
+स्वल्पमप्यस्य धर्मस्य, त्रायते महतो भयात्।। (२-४०)
+</div>
+
+<div class="gita-verse">
+व्यवसायात्मिका बुद्धिः, एकेह कुरुनन्दन।  <br>
+बहुशाखा ह्यनन्ताश्च्, बुद्धयोऽव्यवसायिनाम्।। (२-४१)
+</div>
+
+<div class="gita-verse">
+यामिमां पुष्पितां(व्ँ) वाचं(म्), प्रवदन्त्यविपश्चितः।  <br>
+वेदवादरताः(≍) पार्थ, नान्यदस्तीति वादिनः।। (२-४२)
+</div>
+
+<div class="gita-verse">
+कामात्मानः(स्) स्वर्गपरा(:), जन्मकर्मफलप्रदाम्।   <br>   
+क्रियाविशेषबहुलां(म्), भोगैश्वर्यगतिं प्रति।। (२- ४३)
+</div>
+
+<div class="gita-verse">
+भोगैश्वर्यप्रसक्तानां(म्), तयापहृतचेतसाम्   <br>
+व्यवसायात्मिका बुद्धिः, समाधौ न विधीयते।। (२-४४)
+</div>
+
+<div class="gita-audio">
+  <audio controls preload="none">
+    <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-40-44.mp3"
+                  type="audio/mpeg">
+          Your browser does not support the audio element.
+  </audio>
+</div>
+</section>
+
+<section class="gita-passage" id="verses-45-47">
+
+<h2>द्वितीयोऽध्यायः ४५-४७</h2>
+
+<div class="gita-verse">
+त्रैगुण्यविषया वेदाः, निस्त्रैगुण्यो भवार्जुन।  <br> 
+निर्द्वन्द्वो नित्यसत्त्वस्थः, निर्योगक्षेम आत्मवान्।। (२-४५)
+</div>
+
+<div class="gita-verse">
+यावानर्थ उदपाने, सर्वतः(स्) संप्लुतोदके। <br>
+तावान्सर्वेषु वेदेषु, ब्राह्मणस्य विजानतः।।  (२-४६)
+</div>
+
+<div class="gita-verse">
+कर्मण्येवाधिकारस्ते, मा फलेषु कदाचन।   <br> 
+मा कर्मफलहेतुर्भूः, मा ते सङ्गोऽस्त्वकर्मणि।।  (२-४७)
+</div>
+
+<div class="gita-audio">
+  <audio controls preload="none">
+    <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-45-47.mp3"
+                  type="audio/mpeg">
+          Your browser does not support the audio element.
+  </audio>
+</div>
+</section>
+
+<section class="gita-passage" id="verses-48-52">
+
+<h2>द्वितीयोऽध्यायः ४८-५२</h2>
+
+<div class="gita-verse">
+योगस्थः(≍) कुरु कर्माणि, सङ्गं(न्) त्यक्त्वा धनञ्जय। <br>   
+सिद्ध्यसिद्ध्योः(स्) समो भूत्वा, समत्वं(य्ँ) योग उच्यते।। (२-४८)
+</div>
+
+<div class="gita-verse">
+दूरेण ह्यवरं(ङ्) कर्म, बुद्धियोगाद्धनञ्जय । <br>
+बुद्धौ शरणमन्विच्छ, कृपणाः(≍) फलहेतवः।। (२-४९)
+</div>
+
+<div class="gita-verse">
+बुद्धियुक्तो जहातीह, उभे सुकृतदुष्कृते। <br> 
+तस्माद्योगाय युज्यस्व, योगः(≍) कर्मसु कौशलम्।।  (२-५०)
+</div>
+
+<div class="gita-verse">
+कर्मजं बुद्धियुक्ता हि, फलं(न्) त्यक्त्वा मनीषिणः। <br>
+जन्मबन्धविनिर्मुक्ताः, पदं(ङ्) गच्छन्त्यनामयम्।। (२-५१)
+</div>
+
+<div class="gita-verse">
+यदा ते मोहकलिलं(म्), बुद्धिर्व्यतितरिष्यति ।  <br>  
+तदा गन्तासि निर्वेदं(म्), श्रोतव्यस्य श्रुतस्य च।।  (२-५२)
+</div>
+
+</div>
+
+<div class="gita-audio">
+  <audio controls preload="none">
+    <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-48-52.mp3"
+                  type="audio/mpeg">
+          Your browser does not support the audio element.
+  </audio>
+</div>
+</section>
+
+
+
 </div>
 
 </main>
@@ -383,6 +491,9 @@ permalink: /gita-chapter-02/
 <a href="#verses-25-29">२५-२९</a>
 <a href="#verses-30-34">३०-३४</a>
 <a href="#verses-35-39">३०-३९</a>
+<a href="#verses-35-39"> ४०- ४ ४</a>
+<a href="#verses-45-47"> ४५-४७</a>
+<a href="#verses-48-52"> ४९-५२</a>
 
 </div>
 
