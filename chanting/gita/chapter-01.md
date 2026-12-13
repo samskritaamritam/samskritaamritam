@@ -189,7 +189,7 @@ permalink: /gita-chapter-01/
 </div>
 
 <div class="gita-verse">
-  हृषीकेशं तदा वाक्यम्, इदमाह महीपते।
+  हृषीकेशं(न्) तदा वाक्यम्, इदमाह महीपते।
 </div>
 
 <div class="gita-speaker">अर्जुन उवाच</div>
@@ -257,8 +257,6 @@ permalink: /gita-chapter-01/
 <section class="gita-passage" id="verses-28-32">
 
 <h2>प्रथमोऽध्यायः २८-३२</h2>
-
-<div class="gita-speaker">अर्जुन उवाच</div>
 
 <div class="gita-verse">
   कृपया परयाऽऽविष्टो(:), विषीदन्निदमब्रवीत्। <br>
@@ -405,6 +403,11 @@ permalink: /gita-chapter-01/
 <div class="gita-verse">
   एवमुक्त्वाऽर्जुनः(स्) संख्ये, रथोपस्थ उपाविशत् । <br>
   विसृज्य सशरं(ञ्) चापं(म्), शोकसंविग्नमानसः ।। (१-४७)
+</div>
+
+<div class="gita-verse">
+  ॐ तत्सदति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे <br>
+  श्रीकृष्णार्जुनसंवादे अर्जुनविषादयोगो नाम प्रथमोऽध्यायः ।।
 </div>
 
 <div class="gita-audio">
