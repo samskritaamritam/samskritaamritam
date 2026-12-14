@@ -192,6 +192,16 @@ permalink: /saturday-7am/
 
 ---
 
+<a id="class-18"></a>
+## Class-18 (12-12-2026)
+
+- Topics: lot, kati
+- **Video:** [Video](https://drive.google.com/file/d/1anbgXJUcddjKLYjhR4jx-Anhk4DrviBe/view?usp=drive_link)
+- **PPT:** [PPT](https://drive.google.com/file/d/1vEkE3R_sSXtKdFk-IzfgnPI3UkhUl0M4/view?usp=drive_link)
+- **Topic-videos:** [lot](https://drive.google.com/file/d/17Cf9odaIvErgjKvBC6FRbArakCCvISuN/view?usp=drive_link), [kati](https://drive.google.com/file/d/1sH-xWWbKYUUx8Q_LxAxw9FRyQOI5viQ6/view?usp=drive_link)
+
+---
+
 </details>
 
 </div>

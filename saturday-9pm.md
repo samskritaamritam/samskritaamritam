@@ -29,6 +29,43 @@ permalink: /saturday-9pm/
 
 <div class="class-main">
 
+<div class="course-view gitayah-bhasha-1-view" id="view-gitayah-bhasha-1" hidden>
+  <div class="book-section" markdown="1">
+[▶ नवीनतमा कक्षा](#gitayah-bhasha-1-class-3)
+
+<a id="gitayah-bhasha-1-class-1"></a>
+## कक्षा-०१ (२१-११-२०२६)
+
+- गीतायाः भाषा-१ पुटसंङ्ख्या ०१-१३,
+- पाठविषयः-१ - पाठः ०१ - मम, भवतः, भवत्याः
+- पाठविषयः-२ - पाठः ०२ - सः, एषः, सा, एषा, तत्, एतत्, ते, एते, ताः, एताः, तानि, एतानि
+- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1K0wKJkUZg0e4ULTuXAbxMP_TiXUGGDKv/view?usp=drive_link)
+
+---
+
+<a id="gitayah-bhasha-1-class-2"></a>
+## कक्षा-०२ (०८-१२-२०२६)
+
+- गीतायाः भाषा-१ पुटसंङ्ख्या १४-१५
+- पाठविषयः-१ - पाठः ०१ - एते के? कः, का, किम्, के, काः, कानि
+- टिप्पण्याम् विषेषचिन्तनम् - मङ्गलाचरणम्
+- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1zhGZ61c5i-j-oPPNd-EpYLN9C1yhLxTC/view?usp=drive_link)
+
+---
+
+<a id="gitayah-bhasha-1-class-3"></a>
+## कक्षा-०२ (१२-१२-२०२६)
+
+- गीतायाः भाषा-१ पुटसंङ्ख्या १५-२६
+- पाठविषयः-१ - पाठः- ०३, एते के ?, पाठ्-०४ पाठः-०५ अत्र तत्र कुत्र अन्यत्र सर्वत्र एकत्र, पाठः-०६ अजन्तशब्दाः (त्रिषु लिङ्गेषु)।
+- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1egmssIcmGFQL6cw4gyKYy-qJZOoLZXjo/view?usp=drive_link)
+
+---
+
+  </div>
+</div>
+
+
 <div class="course-view sambhashanam-view" id="view-sambhashanam">
 <div class="book-section" markdown="1">
 [▶ नवीनतमा कक्षा](#class-28)
@@ -362,34 +399,6 @@ permalink: /saturday-9pm/
 ---
 
 </div>
-</div>
-
-<div class="course-view gitayah-bhasha-1-view" id="view-gitayah-bhasha-1" hidden>
-  <div class="book-section" markdown="1">
-[▶ नवीनतमा कक्षा](#gitayah-bhasha-1-class-1)
-
-<a id="gitayah-bhasha-1-class-1"></a>
-## कक्षा-०१ (२१-११-२०२६)
-
-- गीतायाः भाषा-१ पुटसंङ्ख्या ०१-१३,
-- पाठविषयः-१ - पाठः ०१ - मम, भवतः, भवत्याः
-- पाठविषयः-२ - पाठः ०२ - सः, एषः, सा, एषा, तत्, एतत्, ते, एते, ताः, एताः, तानि, एतानि
-- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1K0wKJkUZg0e4ULTuXAbxMP_TiXUGGDKv/view?usp=drive_link)
-
----
-
-<a id="gitayah-bhasha-1-class-2"></a>
-## कक्षा-०२ (०८-१२-२०२६)
-
-- गीतायाः भाषा-१ पुटसंङ्ख्या १४-१५
-- पाठविषयः-१ - पाठः ०१ - एते के? कः, का, किम्, के, काः, कानि
-- टिप्पण्याम् विषेषचिन्तनम् - मङ्गलाचरणम्
-- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1zhGZ61c5i-j-oPPNd-EpYLN9C1yhLxTC/view?usp=drive_link)
-
----
-    
-    
-  </div>
 </div>
 
 </div>
