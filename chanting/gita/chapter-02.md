@@ -621,7 +621,7 @@ permalink: /gita-chapter-02/
 
 <section class="gita-passage" id="verses-71-72">
 
-<h2>द्वितीयोऽध्यायः ६७-७०</h2>
+<h2>द्वितीयोऽध्यायः ७१-७२</h2>
 
 <div class="gita-verse">
 विहाय कामान्यः(स्) सर्वान्, पुमांश्चरति निःस्पृहः । <br>   
@@ -662,9 +662,14 @@ permalink: /gita-chapter-02/
 <a href="#verses-25-29">२५-२९</a>
 <a href="#verses-30-34">३०-३४</a>
 <a href="#verses-35-39">३०-३९</a>
-<a href="#verses-35-39"> ४०- ४ ४</a>
+<a href="#verses-35-39"> ४०-४४</a>
 <a href="#verses-45-47"> ४५-४७</a>
 <a href="#verses-48-52"> ४९-५२</a>
+<a href="#verses-53-56"> ५३-५६</a>
+<a href="#verses-57-61"> ५७-६१</a>
+<a href="#verses-62-66"> ६२-६६</a>
+<a href="#verses-67-70"> ६७-७०</a>
+<a href="#verses-71-72"> ७१-७२</a>
 
 </div>
 
