@@ -633,6 +633,11 @@ permalink: /gita-chapter-02/
 स्थित्वाऽस्याम्-अन्तकालेऽपि, ब्रह्मनिर्वाणम्-ऋच्छति।। (२-७१)।
 </div>
 
+<div class="gita-verse">
+  ॐ तत्सदिति श्रीमद्भगवद्गीतासु उपनिषत्सु ब्रह्मविद्यायां योगशास्त्रे <br>
+  श्रीकृष्णार्जुनसंवादे साङ्ख्ययोगो नाम द्वितीयोऽध्यायः ।।
+</div>
+
 <div class="gita-audio">
   <audio controls preload="none">
     <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-71-72.mp3"
