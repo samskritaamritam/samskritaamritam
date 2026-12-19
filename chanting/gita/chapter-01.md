@@ -263,7 +263,7 @@ permalink: /gita-chapter-01/
 </div>  
  <div class="gita-speaker">अर्जुन उवाच</div> 
  <div class="gita-verse">
-  दृष्ट्वेमं स्वजनं कृष्ण, युयुत्सुं समुपस्थितम्।। (१-२८)
+  दृष्ट्वेमं स्वजनं(ङ्) कृष्ण, युयुत्सुं समुपस्थितम्।। (१-२८)
 </div>
 
 <div class="gita-verse">

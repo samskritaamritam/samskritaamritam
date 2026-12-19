@@ -470,6 +470,177 @@ permalink: /gita-chapter-02/
 </div>
 </section>
 
+<section class="gita-passage" id="verses-53-56">
+
+<h2>द्वितीयोऽध्यायः ५३-५६</h2>
+
+<div class="gita-verse">
+श्रुतिविप्रतिपन्ना ते, यदा स्थास्यति निश्चला। <br>   
+समाधावचला बुद्धिः, तदा योगमवाप्स्यसि।। (२-५३)
+</div>
+
+
+<div class="gita-speaker">अर्जुन उवाच</div>
+
+<div class="gita-verse">
+स्थितप्रज्ञस्य का भाषा, समाधिस्थस्य केशव। <br>
+स्थितधीः(≍) किं प्रभाषेत, किमासीत व्रजेत किम् ।। (२-५४)
+</div>
+
+<div class="gita-speaker">श्री भगवानुवाच </div>
+
+<div class="gita-verse">
+प्रजहाति यदा कामान्, सर्वान् पार्थ मनोगतान्। <br> 
+आत्मन्येवात्मना तुष्टः, स्थितप्रज्ञस्तदोच्यते।। (२-५५)
+</div>
+
+<div class="gita-verse">
+दुः(≍)खेष्वनुद्विग्नमनाः, सुखेषु विगतस्पृहः। <br>
+वीतरागभयक्रोधः, स्थितधीर्मुनिरुच्यते ।। (२-५६)
+</div>
+
+<div class="gita-audio">
+  <audio controls preload="none">
+    <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-53-56.mp3"
+                  type="audio/mpeg">
+          Your browser does not support the audio element.
+  </audio>
+</div>
+</section>
+
+<section class="gita-passage" id="verses-57-61">
+
+<h2>द्वितीयोऽध्यायः ५७-६१</h2>
+
+<div class="gita-verse">
+यः(स्) सर्वत्रानभिस्नेहः, तत्तत्प्राप्य शुभाशुभम् । <br>   
+नाभिनन्दति न द्वेष्टि, तस्य प्रज्ञा प्रतिष्ठिता।। (२-५७)
+</div>
+
+<div class="gita-verse">
+यदा संहरते चायं, कूर्मोऽङ्गानीव सर्वशः। <br>
+इन्द्रियाणीन्द्रियार्थेभ्यः, तस्य प्रज्ञा प्रतिष्ठिता।। (२-५८)
+</div>
+
+<div class="gita-verse">
+विषया विनिवर्तन्ते, निराहारस्य देहिनः । <br> 
+रसवर्जं रसोऽप्यस्य, परं(न्) दृष्ट्वा निवर्तते।। (२-५९)
+</div>
+
+<div class="gita-verse">
+यततो ह्यपि कौन्तेय, पुरुषस्य विपश्चितः । <br>
+इन्द्रियाणि प्रमाथीनि, हरन्ति प्रसभं मनः।। (२-६०)
+</div>
+
+<div class="gita-verse">
+तानि सर्वाणि संयम्य, युक्त आसीत मत्परः । <br>
+वशे हि यस्येन्द्रियाणि, तस्य प्रज्ञा प्रतिष्ठिता।। (२-६१)
+</div>
+
+<div class="gita-audio">
+  <audio controls preload="none">
+    <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-57-61.mp3"
+                  type="audio/mpeg">
+          Your browser does not support the audio element.
+  </audio>
+</div>
+</section>
+
+<section class="gita-passage" id="verses-62-66">
+
+<h2>द्वितीयोऽध्यायः ६२-६६</h2>
+
+<div class="gita-verse">
+ध्यायतो विषयान्पुंसः, सङ्गस्तेषूपजायते । <br>   
+सङ्गात् संजायते कामः, कामात्क्रोधोऽभिजायते ।। (२-६२)
+</div>
+
+<div class="gita-verse">
+क्रोधाद्भवति संमोहः, संमोहात्स्मृतिविभ्रमः । <br>
+स्मृतिभ्रंशाद् बुद्धिनाशः, बुद्धिनाशात्प्रणश्यति ।। (२-६३)।
+</div>
+
+<div class="gita-verse">
+रागद्वेषवियुक्तैस्तु, विषयानिन्द्रियैश्चरन् । <br>
+आत्मवश्यैर्विधेयात्मा, प्रसादमधिगच्छति ।। (२-६४)।
+</div>
+
+<div class="gita-verse">
+प्रसादे सर्वदुःखानां(म्), हानिरस्योपजायते । <br> 
+प्रसन्नचेतसो ह्याशु, बुद्धिः(≍) पर्यवतिष्ठते ।। (२-६५)
+</div>
+
+<div class="gita-verse">
+नास्ति बुद्धिरयुक्तस्य, न चायुक्तस्य भावना ।  <br>
+न चाभावयतः(श्) शान्तिः अशान्तस्य कुतः(स्) सुखम् ।। (२-६६)।
+</div>
+
+<div class="gita-audio">
+  <audio controls preload="none">
+    <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-62-66.mp3"
+                  type="audio/mpeg">
+          Your browser does not support the audio element.
+  </audio>
+</div>
+</section>
+
+<section class="gita-passage" id="verses-67-70">
+
+<h2>द्वितीयोऽध्यायः ६७-७०</h2>
+
+<div class="gita-verse">
+इन्द्रियाणां हि चरतां(म्), यन्मनोऽनुविधीयते । <br>   
+तदस्य हरति प्रज्ञां, वायुर्नावमिवाम्भसि।। (२-६७)
+</div>
+
+<div class="gita-verse">
+तस्माद्यस्य महाबाहो, निगृहीतानि सर्वशः । <br>
+इन्द्रियाणीन्द्रियार्थेभ्यः, तस्य प्रज्ञा प्रतिष्ठिता।। (२-६८)।
+</div>
+
+<div class="gita-verse">
+या निशा सर्वभूतानां, तस्यां(ञ्) जागर्ति संयमी । <br>
+यस्यां(ञ्) जाग्रति भूतानि, सा निशा पश्यतो मुनेः ।। (२-६४)।
+</div>
+
+<div class="gita-verse">
+ आपूर्यमाणम्-अचलप्रतिष्ठं <br>
+  <span class="pada-offset"> समुद्रमापः(≍) प्रविशन्ति यद्वत् । </span> <br>
+  तद्वत्कामा यं प्रविशन्ति सर्वे <br>
+  <span class="pada-offset"> स शान्तिमाप्नोति न कामकामी ।। (२-६५) </span>
+</div>
+
+<div class="gita-audio">
+  <audio controls preload="none">
+    <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-67-70.mp3"
+                  type="audio/mpeg">
+          Your browser does not support the audio element.
+  </audio>
+</div>
+</section>
+
+<section class="gita-passage" id="verses-71-72">
+
+<h2>द्वितीयोऽध्यायः ६७-७०</h2>
+
+<div class="gita-verse">
+विहाय कामान्यः(स्) सर्वान्, पुमांश्चरति निःस्पृहः । <br>   
+निर्ममो निरहंकारः, स शांतिम्-अधिगच्छति ।। (२-७०)
+</div>
+
+<div class="gita-verse">
+एषा ब्राह्मी स्थितिः(≍) पार्थ, नैनां प्राप्य विमुह्यति । <br>
+स्थित्वाऽस्याम्-अन्तकालेऽपि, ब्रह्मनिर्वाणम्-ऋच्छति।। (२-७१)।
+</div>
+
+<div class="gita-audio">
+  <audio controls preload="none">
+    <source src="https://audio.samskritaamritam.co.in/gita/Ch-02/Ch-02-71-72.mp3"
+                  type="audio/mpeg">
+          Your browser does not support the audio element.
+  </audio>
+</div>
+</section>
 
 
 </div>
