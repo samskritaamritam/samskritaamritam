@@ -4,7 +4,7 @@ title: Programs
 permalink: /programs/
 ---
 
-# Programs
+# कार्यक्रमाः 
 
 ## गीताजयन्ती – २०२६
 
