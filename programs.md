@@ -10,9 +10,8 @@ permalink: /programs/
 
 **20 December 2026**
 
-गीतापारायणम् — प्रथमः अध्यायः, द्वितीयः अध्यायः च।
-
-A special Gita Jayanti programme featuring the parayanam of Bhagavad Gita Chapters 1 and 2, followed by a talk on the benefits of Gita Parayanam.
+We the members of Samskritaamritam celebrated Gita Jayanti on 20th Dec 2026 by chanting of Chapter 1 and 2
+of Bhagavad Gita followed by an hour lecture on गीतामहात्म्यम् - The Greatness of Gita.
 
 <div class="program-video" style="position:relative;width:100%;aspect-ratio:16/9;margin:1.25rem 0;">
   <iframe
