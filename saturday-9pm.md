@@ -12,15 +12,15 @@ permalink: /saturday-9pm/
     <span class="book-title" id="selected-course-title">सम्भाषणवर्गः</span>
   </summary>
   <div class="course-picker-options" style="padding: .6rem 0;">
-    <button type="button" class="course-option" data-course="sambhashanam"
-      style="display:grid;grid-template-columns:70px 1fr;align-items:center;gap:1rem;width:100%;padding:.6rem 1rem;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;">
-      <img src="{{ '/assets/images/books/sambhAShanam.png' | relative_url }}" alt="" class="book-cover">
-      <span>सम्भाषणवर्गः</span>
-    </button>
     <button type="button" class="course-option" data-course="gitayah-bhasha-1"
       style="display:grid;grid-template-columns:70px 1fr;align-items:center;gap:1rem;width:100%;padding:.6rem 1rem;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;">
       <img src="{{ '/assets/images/classes/gItAyAH-bhASHA-1.jpg' | relative_url }}" alt="" class="book-cover">
       <span>गीतायाः भाषा-१</span>
+    </button>
+    <button type="button" class="course-option" data-course="sambhashanam"
+      style="display:grid;grid-template-columns:70px 1fr;align-items:center;gap:1rem;width:100%;padding:.6rem 1rem;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;">
+      <img src="{{ '/assets/images/books/sambhAShanam.png' | relative_url }}" alt="" class="book-cover">
+      <span>सम्भाषणवर्गः</span>
     </button>
   </div>
 </details>
@@ -48,17 +48,27 @@ permalink: /saturday-9pm/
 
 - गीतायाः भाषा-१ पुटसंङ्ख्या १४-१५
 - पाठविषयः-१ - पाठः ०१ - एते के? कः, का, किम्, के, काः, कानि
-- टिप्पण्याम् विषेषचिन्तनम् - मङ्गलाचरणम्
+- टिप्पण्यां विषेषचिन्तनम् - मङ्गलाचरणम्
 - [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1zhGZ61c5i-j-oPPNd-EpYLN9C1yhLxTC/view?usp=drive_link)
 
 ---
 
 <a id="gitayah-bhasha-1-class-3"></a>
-## कक्षा-०२ (१२-१२-२०२६)
+## कक्षा-०३ (१२-१२-२०२६)
 
 - गीतायाः भाषा-१ पुटसंङ्ख्या १५-२६
 - पाठविषयः-१ - पाठः- ०३, एते के ?, पाठ्-०४ पाठः-०५ अत्र तत्र कुत्र अन्यत्र सर्वत्र एकत्र, पाठः-०६ अजन्तशब्दाः (त्रिषु लिङ्गेषु)।
 - [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1egmssIcmGFQL6cw4gyKYy-qJZOoLZXjo/view?usp=drive_link)
+
+---
+
+<a id="gitayah-bhasha-1-class-4"></a>
+## कक्षा-०४ (२६-१२-२०२६)
+
+- गीतायाः भाषा-१ पुटसंङ्ख्या १५-३३
+- पाठविषयः- अजन्तशब्दाः (त्रिषु वचनेषु)
+- टिप्पण्यां विशेषचिन्तनम् - माहेश्वरसूत्राणि
+- [दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1zc4Gi8ipG2S6jbZs4iXAtzwCcEJ3zRCQ/view?usp=drive_link)
 
 ---
 
