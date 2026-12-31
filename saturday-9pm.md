@@ -7,9 +7,9 @@ permalink: /saturday-9pm/
 
 <details class="book-section course-picker" id="course-picker" style="margin-bottom: 1.2rem;">
   <summary class="book-summary" id="course-picker-summary">
-    <img src="{{ '/assets/images/books/sambhAShanam.png' | relative_url }}"
-         alt="सम्भाषणवर्गः" class="book-cover" id="selected-course-image">
-    <span class="book-title" id="selected-course-title">सम्भाषणवर्गः</span>
+    <img src="{{ '/assets/images/classes/gItAyAH-bhASHA-1.jpg' | relative_url }}"
+         alt="गीतायाः भाषा-१" class="book-cover" id="selected-course-image">
+    <span class="book-title" id="selected-course-title">गीतायाः भाषा-१</span>
   </summary>
   <div class="course-picker-options" style="padding: .6rem 0;">
     <button type="button" class="course-option" data-course="gitayah-bhasha-1"
@@ -29,7 +29,7 @@ permalink: /saturday-9pm/
 
 <div class="class-main">
 
-<div class="course-view gitayah-bhasha-1-view" id="view-gitayah-bhasha-1" hidden>
+<div class="course-view gitayah-bhasha-1-view" id="view-gitayah-bhasha-1">
   <div class="book-section" markdown="1">
 [▶ नवीनतमा कक्षा](#gitayah-bhasha-1-class-3)
 
@@ -76,7 +76,7 @@ permalink: /saturday-9pm/
 </div>
 
 
-<div class="course-view sambhashanam-view" id="view-sambhashanam">
+<div class="course-view sambhashanam-view" id="view-sambhashanam" hidden>
 <div class="book-section" markdown="1">
 [▶ नवीनतमा कक्षा](#class-28)
 
@@ -415,7 +415,7 @@ permalink: /saturday-9pm/
 
 <aside class="class-sidebar">
 
-<div class="sidebar-view sambhashanam-sidebar" id="sidebar-sambhashanam">
+<div class="sidebar-view sambhashanam-sidebar" id="sidebar-sambhashanam" hidden>
 <details open markdown="1">
 <summary>पठनसामग्री</summary>
 

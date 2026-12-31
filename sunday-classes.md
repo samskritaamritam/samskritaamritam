@@ -374,15 +374,16 @@ permalink: /sunday-classes/
 
 - पाठविषयः - कर्म अभ्यासः 
 - टिप्पण्यां पाठः - उपसर्गाः
-- **दृश्यश्रव्यमुद्रणम्:** [▶ दृश्यश्रव्यमुद्रणम्] (https://drive.google.com/file/d/18bh50Ph2cJXid-AiL_UXKLmZKkbf4Uhg/view?usp=drive_link)
+- **दृश्यश्रव्यमुद्रणम्:** [▶ दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/18bh50Ph2cJXid-AiL_UXKLmZKkbf4Uhg/view?usp=drive_link)
 
 ---
 
 <a id="class-36"></a>
 ## कक्षा-३६ (२७-१२-२०२६)
 
-- पाठविषयः - पाठः - १९, धातूनां प्रकाराः, पुटसङ्ख्या - ११८, ११९
-- **दृश्यश्रव्यमुद्रणम्:** [▶ दृश्यश्रव्यमुद्रणम्] (https://drive.google.com/file/d/1HQ9HffpRweKR_oMOU4JF2Qu_wLyxNqGA/view?usp=drive_link)
+- पाठविषयः - द्विकर्मप्रयोगः
+- पाठः - १९, धातूनां प्रकाराः, पुटसङ्ख्या - ११८, ११९
+- **दृश्यश्रव्यमुद्रणम्:** [▶ दृश्यश्रव्यमुद्रणम्](https://drive.google.com/file/d/1HQ9HffpRweKR_oMOU4JF2Qu_wLyxNqGA/view?usp=drive_link)
 
 ---
 
